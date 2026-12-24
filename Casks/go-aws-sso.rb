@@ -4,21 +4,21 @@ cask "go-aws-sso" do
 
   on_macos do
     on_arm do
-      sha256 "6f4c1cc83483b94e008b36d0fd64d3c02fabd45f7c205746794fdec2f779bf78"
+      sha256 "e3ecaeb06c6b12534901df4e7cba4cec8e7fab78ab189ea4049f387188058184"
       url "https://github.com/mikelorant/go-aws-sso/releases/download/v#{version}/go-aws-sso_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "68f950a59c447812340c42415f0cdba6216b883568b4040e848c7fa924eb6b4e"
+      sha256 "3a8e46422180909670ac5d534be6046abeabda4ea0e03af90847906796bfc63f"
       url "https://github.com/mikelorant/go-aws-sso/releases/download/v#{version}/go-aws-sso_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "652de0621ee0db1f74cad726dd11eb59532476195ae096915ccf541dbaa744f6"
+      sha256 "b8811dc16a21641ec2ae332ad032f4c18fbf188f85527f0b60404fa385fc9734"
       url "https://github.com/mikelorant/go-aws-sso/releases/download/v#{version}/go-aws-sso_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "cb16ce141097565398ac926d86cd9ba0d926e0949c33e074ca4acf485e2c47f7"
+      sha256 "4ae24b2e1f94e8c2e2f02a538d2dc0b55fd918ece3da4a79db7dbe92695f4b9d"
       url "https://github.com/mikelorant/go-aws-sso/releases/download/v#{version}/go-aws-sso_#{version}_linux_amd64.tar.gz"
     end
   end
